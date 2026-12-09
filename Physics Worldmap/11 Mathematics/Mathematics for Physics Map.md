@@ -68,6 +68,7 @@ updated: 2026-07-30
 | [[Graphs and Networks]] | intermediate | established | Graphs capture relational structure; spectra, flows, paths, and communities connect topology to dynamics. |
 | [[Perturbation Theory]] | intermediate | established | A solution is expanded about a tractable limit, with validity controlled by a small parameter and possible secular breakdown. |
 | [[Asymptotic Analysis]] | advanced | established | Asymptotics extract leading behavior in a limit even when a series is divergent or nonuniform. |
+| [[Riemann Hypothesis and Quantum Chaos]] | advanced | mixed | Zeta zeros share GUE spectral statistics with chaotic quantum systems; a machine-verified proof of RH was announced in Nov 2026 by an algebraic, not spectral, route. |
 | [[Multiple Scale Analysis]] | advanced | established | Separate slow and fast variables remove secular terms and capture modulated dynamics. |
 | [[Special Functions]] | intermediate | established | Orthogonal polynomials and functions arise as eigenfunctions of canonical differential operators and geometries. |
 | [[Numerical Linear Algebra]] | intermediate | established | Stable factorizations and iterative solvers make large discretized physics problems tractable. |

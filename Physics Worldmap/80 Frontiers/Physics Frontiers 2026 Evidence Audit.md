@@ -40,6 +40,20 @@ Useful orientation sources include the [Particle Data Group 2026 review collecti
 
 ---
 
+## 0. Dated update — mathematical frontier, as of 2026-12-09
+
+> [!caution] Scope of this update
+> This section was added on 2026-12-09 from secondary sources (Quanta Magazine, Science News, Washington Post, Wikipedia), each read on that date. The rest of this note keeps its `status_as_of: 2026-07-30`. Labels follow the legend below, with one more distinction that 2026 made necessary: **machine-verified** (a formal proof checked in Lean) is not the same as **humanly understood** (an argument the community has read and absorbed). None of these rows is a reading of the underlying proofs.
+
+| Problem | What was announced | Evidence label | What remains open |
+|---|---|---|---|
+| Riemann hypothesis (and GRH for Dirichlet L-functions) | L. Alpöge (Anthropic), working with an internal Claude model, released a Lean formalisation (2026-11-20). | **Machine-verified.** The Lean FRO and the Mathlib Initiative stated "full confidence" on 2026-11-21, and A. Sutherland checked the shortened versions by 2026-11-26. **Not yet humanly understood.** | A human-readable account; the Clay Institute reportedly expects at least two years. See [[Riemann Hypothesis and Quantum Chaos]]. |
+| Yang–Mills existence and mass gap | Two AI-assisted rigorous *constructions* (Nov 2026): an OpenAI-model result handled by an independent committee (Lean code 2026-11-10), and Alpöge–Sussman (about 1,400 pp., Lean 2026-11-20). | **Partial; machine-verified constructions.** Short-distance construction and uniqueness only. | Long-distance uniqueness, and the **mass gap**, which the Millennium problem requires. Quanta, 2026-12-09. |
+| 2D nonlinear sigma model | Complete construction with a mass gap (OpenAI release, Oct 2026). | **Reported complete.** Verification status not checked here. | Human understanding; the bearing on 4D Yang–Mills. |
+| Navier–Stokes existence and smoothness | OpenAI announced (2026-09-08) a model result showing failure "in certain highly contrived circumstances". A Buckmaster–Alpöge effort was close behind (Quanta). | **Claim with a priority dispute**, listed under "claimed proofs". | Whether it meets the Clay formulation; independent verification. The 1D model problem gCLM saw rapid rigorous progress in Nov 2026 (Hou–Qin–Song; Huang–Li). See the row in §7. |
+
+---
+
 ## 1. Foundations, quantum information, and quantum gravity
 
 ### Current status
@@ -172,7 +186,7 @@ Equilibrium ensembles, renormalization-group ideas and universality explain why 
 | Frontier | What is known | What remains open | Decisive observables and programs |
 |---|---|---|---|
 | Turbulence | Navier–Stokes equations model ordinary continuum flow across vast regimes; statistical cascades and coherent structures are well documented. | Predictive closure, intermittency and anomalous scaling; transition to turbulence; wall turbulence and drag; rare events; control across scales. | High-Reynolds-number experiments, DNS/LES cross-validation, Lagrangian tracking and exact-law tests. A useful problem statement is [“What Is the Turbulence Problem?”](https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842). |
-| Navier–Stokes regularity | Global smooth solutions are known in 2D and in restricted 3D cases. | Whether smooth, finite-energy 3D incompressible solutions exist for all time or can develop singularities—the [Clay Millennium problem](https://www.claymath.org/lectures/navier-stokes-existence-and-smoothness/). | Rigorous analysis and computer-assisted bounds. Solving regularity would **not by itself** solve practical turbulence closure. |
+| Navier–Stokes regularity | Global smooth solutions are known in 2D and in restricted 3D cases. | Whether smooth, finite-energy 3D incompressible solutions exist for all time or can develop singularities—the [Clay Millennium problem](https://www.claymath.org/lectures/navier-stokes-existence-and-smoothness/). | Rigorous analysis and computer-assisted bounds. Solving regularity would **not by itself** solve practical turbulence closure. **2026-12-09:** a claimed blowup result was announced on 2026-09-08; see §0. |
 | Far-from-equilibrium ensembles | Fluctuation theorems, linear response, macroscopic fluctuation theory and stochastic thermodynamics cover important regimes. | A general variational or ensemble principle; phase transitions in trajectory space; entropy production inference; strongly driven interacting systems. | Full counting statistics, controlled colloids/circuits, large-deviation measurements and exact solvable limits. |
 | Glass transition and aging | Relaxation becomes heterogeneous and extremely slow without ordinary crystalline order. | Whether an ideal thermodynamic transition exists in finite dimensions; relation to jamming; memory, rejuvenation and yielding. | Long-duration experiments, ultrastable glasses, colloids/granular systems, spin-glass tests and simulations. |
 | Chaos and predictability | Lyapunov exponents, bifurcations and attractors characterize low-dimensional chaos. | Predictability of high-dimensional, noisy, nonstationary systems; rare extremes; causal reduction and data assimilation under model error. | Controlled nonlinear experiments, ensemble forecasts, operator-learning validation and invariant/statistical diagnostics. |
