@@ -9,7 +9,7 @@ Pipeline (all in this folder; needs numpy, scipy, mpmath, python-flint):
 2. `minpoly.py hp.json P maxdeg` searches for an integer relation for μ by LLL (python-flint) at precision P. A relation is
    accepted only if its height h satisfies (deg+1)·log10(h) < 0.85·P, i.e. it is far below the chance height
    10^{P/(deg+1)}. Without this test, degree-42 "relations" at exactly chance height appear for any number.
-3. `certify_nf.py hp.json minpoly.json d` expresses every Gram value in Q(μ) by LLL (also with the chance-height test),
+3. `certify_nf.py hp.json minpoly.json d` (first-pass check; floating-point PSD — superseded for the proof by step 4) expresses every Gram value in Q(μ) by LLL (also with the chance-height test),
    then **certifies exactly**:
    - the Gram matrix has rank exactly d over Q(μ) = Q[x]/(q), by Gaussian elimination in the number field (python-flint `fmpq_poly`);
    - its d nonzero eigenvalues are positive (60 digits, margin ≫ error);
@@ -22,3 +22,10 @@ Lessons recorded the hard way:
   out 24 and the certificate rightly failed. The chance-height filter now rejects such guesses.
 - Check the *live* table for an existing polynomial before calling anything new. Several hits, e.g. (14,43) and (22,66),
   had been made exact by Cohn and Vahteristo in 2026.
+4. `verify_rigorous.py d N` is **the proof**. It was written by an independent hostile review. Steps:
+   - root isolation by an exact rational sign change, plus arb root separation;
+   - G₁₁ positive definite via arb leading minors;
+   - the exact Schur complement G₂₁X − G₂₂ = 0 over Q[x]/(q);
+   - ordering and rattler slacks proved with arb balls.
+
+   It runs from the archived files only: `results/spherical_codes/exact_new/hp_{d}_{N}_full.json` and `live_inputs/` (SHA-256 pinned).

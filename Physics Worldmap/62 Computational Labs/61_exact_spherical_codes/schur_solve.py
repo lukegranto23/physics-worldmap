@@ -4,7 +4,7 @@ import sys, json, urllib.request, numpy as np, mpmath as mp
 from scipy.optimize import least_squares
 from scipy.linalg import qr
 def fetch(d,N):
-    with urllib.request.urlopen(f"https://spherical-codes.org/data/{d}/{N}",timeout=60) as r:
+    with urllib.request.urlopen(f"https://spherical-codes.org/coordinates/{d}/{N}",timeout=60) as r:
         return np.array([[float(v) for v in l.split(",")] for l in r.read().decode().strip().splitlines()])
 def setup(X,d):
     X=X/np.linalg.norm(X,axis=1,keepdims=True); G=X@X.T; np.fill_diagonal(G,-2); mu=G.max()
