@@ -151,3 +151,11 @@ No new theory is claimed by this edition. The vault is external, inspectable res
 **Spherical codes (2026-10-09).** [[Benchmark 022 — Improved Spherical Codes for Cohn's Table]]: 35 entries of Cohn's table are improved and verified against the live table. Submitted 2026-10-09; all 35 accepted, pending the maintainer's review.
 
 **Exact S5 code (2026-10-09).** [[Benchmark 023 — An Exact S5-Symmetric Spherical Code in 13 Dimensions]]: the (13, 58/59) codes have an exact algebraic description with a rigorous existence certificate. These codes and further numerical improvements to (13, 71/72) were uploaded 2026-10-09; all were accepted.
+
+**Status check (2026-12-09).**
+- **Spherical codes.** Only 2 table entries are still credited to Luke Granto. Others, including the maintainer's re-optimisation, have since improved the rest, as expected in a live table. The exact (13, 60) entry with polynomial 1196x⁴−1428x³+411x²+18x−9 stands.
+- **gCLM critical advection (lab 60).** 50-digit runs give a_c = 0.68906653370074572991637210…, about 25 digits against the 16 previously published. The rigorous step we planned was **overtaken**: Hou–Qin–Song (arXiv 2611.36518 and 2611.36523, 2026-11-26) construct the critical whole-line profile and give a computer-assisted blowup result for a critical parameter in (0.689, 0.690). Huang–Li (2611.37084) prove blowup from C_c^∞ data for all a ≤ 1.
+- **Lab 59.** The certifier re-derived 21 *known* exact table values; none is new. For the open (11, 37) entry, the solve is isolated and μ = 0.1411193060547215588939699844784554…, but no polynomial of degree ≤ 24 with coefficients ≤ 10⁶ fits (the run was not committed).
+- **Mathematical frontier.** See [[Physics Frontiers 2026 Evidence Audit]] §0 and [[Riemann Hypothesis and Quantum Chaos]].
+
+**Exact values for open table entries (2026-12-10).** [[Benchmark 024 — Exact Algebraic Values for Six Open Entries of Cohn's Table]]: (9,43), (13,49), (17,56), (19,44), (19,55) and (24,68) now have certified minimal polynomials of degree 24, 18, 20, 18, 21 and 20. An independent hostile review and interval-arithmetic proofs (lab 61 `verify_rigorous.py`) confirm them. None is listed in the live table. These have not yet been communicated to the maintainer.

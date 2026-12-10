@@ -24,9 +24,10 @@ Open [[Physics Frontiers 2026 Evidence Audit]] for the source-backed cross-field
 | [[Foundations of Physics Map]] | Arrow of time and low-entropy initial conditions | open or active | define discriminating observable |
 | [[Foundations of Physics Map]] | Naturalness, fine-tuning, and model selection | open or active | define discriminating observable |
 | [[Foundations of Physics Map]] | Limits of scientific inference in cosmology and multiverse proposals | open or active | define discriminating observable |
-| [[Mathematics for Physics Map]] | Rigorous foundations of quantum field theory in four dimensions | open or active | define discriminating observable |
+| [[Mathematics for Physics Map]] | Rigorous foundations of quantum field theory in four dimensions | active (2026-12: partial AI-assisted Yang–Mills constructions; mass gap open) | see [[Physics Frontiers 2026 Evidence Audit]] §0 |
 | [[Mathematics for Physics Map]] | Geometric and categorical structures behind dualities | open or active | define discriminating observable |
-| [[Mathematics for Physics Map]] | Turbulence regularity and nonlinear PDE behavior | open or active | define discriminating observable |
+| [[Mathematics for Physics Map]] | Riemann hypothesis and the spectral (quantum-chaos) correspondence | machine-verified proof announced 2026-11; human understanding pending | [[Riemann Hypothesis and Quantum Chaos]] |
+| [[Mathematics for Physics Map]] | Turbulence regularity and nonlinear PDE behavior | open or active (2026-09: claimed Navier–Stokes blowup, unverified here) | see [[Physics Frontiers 2026 Evidence Audit]] §0 |
 | [[Mathematics for Physics Map]] | Certified numerical methods for multiscale physics | open or active | define discriminating observable |
 | [[Mathematics for Physics Map]] | Mathematics of learning, inference, and coarse-graining | open or active | define discriminating observable |
 | [[Classical Mechanics Map]] | Long-time stability and transport in nearly integrable many-body systems | open or active | define discriminating observable |
